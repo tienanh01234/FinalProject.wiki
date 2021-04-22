@@ -1,4 +1,4 @@
 The screen allows users to enter their username and score.
-![background](https://imgur.com/hDkWqXU)
+![](https://i.imgur.com/nPrWxIt.png)
 The user's point notification screen
 ![](https://imgur.com/nPrWxIt)
